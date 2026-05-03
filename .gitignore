@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+
+logs/
+recordings/
+plots/
+
+.idea/
+.vscode/
+
+*.log
